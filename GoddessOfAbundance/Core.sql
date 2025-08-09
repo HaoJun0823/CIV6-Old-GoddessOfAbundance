@@ -1,0 +1,33 @@
+-- Core
+-- Author: HaoJun0823
+-- DateCreated: 8/13/2021 12:21:12 PM
+--------------------------------------------------------------
+INSERT INTO BeliefModifiers (BeliefType, ModifierId) VALUES 
+('BELIEF_GODDESS_OF_ABUNDANCE', 'MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, NewOnly, OwnerRequirementSetId, SubjectRequirementSetId) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH', 'MODIFIER_ALL_PLAYERS_ATTACH_MODIFIER', 0, 0, 0, NULL, 'PLAYER_HAS_PANTHEON_REQUIREMENTS');
+
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH', 'ModifierId', 'MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT');
+
+INSERT INTO BeliefModifiers (BeliefType, ModifierId) VALUES 
+('BELIEF_GODDESS_OF_ABUNDANCE', 'MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH2');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, NewOnly, OwnerRequirementSetId, SubjectRequirementSetId) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH2', 'MODIFIER_ALL_PLAYERS_ATTACH_MODIFIER', 0, 0, 0, NULL, 'PLAYER_HAS_PANTHEON_REQUIREMENTS');
+
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_ATTACH2', 'ModifierId', 'MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT2');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, NewOnly, OwnerRequirementSetId, SubjectRequirementSetId) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT', 'MODIFIER_PLAYER_GRANT_FAITH_FROM_HARVEST', 0, 0, 0, NULL, NULL);
+
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT', 'Amount', '100');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, NewOnly, OwnerRequirementSetId, SubjectRequirementSetId) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT2', 'MODIFIER_PLAYER_GRANT_FAITH_FROM_REMOVE_FEATURE', 0, 0, 0, NULL, NULL);
+
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES 
+('MODIFIER_BELIEF_GODDESS_OF_ABUNDANCE_EFFECT2', 'Amount', '100');

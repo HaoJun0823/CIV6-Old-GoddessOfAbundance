@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Core -->
+<!-- Author: HaoJun0823 -->
+<!-- DateCreated: 8/13/2021 12:21:04 PM -->
+<GameData>
+	<Types>
+		<Row Type="BELIEF_GODDESS_OF_ABUNDANCE" Kind="KIND_BELIEF"/>
+	</Types>
+	<Beliefs>
+		<Row BeliefType="BELIEF_GODDESS_OF_ABUNDANCE" Name="LOC_BELIEF_GODDESS_OF_ABUNDANCE_NAME" Description="LOC_BELIEF_GODDESS_OF_ABUNDANCE_DESCRIPTION" BeliefClassType="BELIEF_CLASS_PANTHEON"/>
+	</Beliefs>
+</GameData>

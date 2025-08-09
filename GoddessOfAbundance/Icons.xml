@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icons -->
+<!-- Author: HaoJun0823 -->
+<!-- DateCreated: 9/24/2021 4:46:50 PM -->
+<GameData>
+	<IconDefinitions>
+		<Row Name="ICON_BELIEF_GODDESS_OF_ABUNDANCE"      Atlas="ICON_ATLAS_BELIEFS_PATHEON" Index="21"/>
+	</IconDefinitions>
+</GameData>

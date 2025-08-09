@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Language -->
+<!-- Author: HaoJun0823 -->
+<!-- DateCreated: 8/13/2021 12:21:19 PM -->
+<GameData>
+	<BaseGameText>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_NAME"   >
+			<Text>Goddess of abundance</Text>
+		</Row>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_DESCRIPTION"   >
+			<Text>Harvest a resource, or delete special cells to obtain [ICON_FAITH] belief value equal to the amount of other benefits.</Text>
+		</Row>
+	</BaseGameText>
+	<LocalizedText>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_NAME"   Language="zh_Hans_CN" >
+			<Text>富饶女神</Text>
+		</Row>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_DESCRIPTION"   Language="zh_Hans_CN" >
+			<Text>收获一种资源，或删除特殊单元格获取等同于其他收益数量的[ICON_FAITH]信仰值。</Text>
+		</Row>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_NAME"   Language="zh_Hant_HK" >
+			<Text>富饒女神</Text>
+		</Row>
+		<Row Tag="LOC_BELIEF_GODDESS_OF_ABUNDANCE_DESCRIPTION"   Language="zh_Hant_HK" >
+		<Text>收穫一種資源，或刪除特殊單元格獲取等同於其他收益數量的[ICON_FAITH]信仰值。 </Text>
+		</Row>
+	</LocalizedText>
+</GameData>
